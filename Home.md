@@ -7,7 +7,7 @@
 
 ## 二、测量结果数据的目录结构
 ### 参数说明：  
-&ensp;&ensp;&ensp;&ensp;工作目录是配置文件config.ini中的cwd字段。测量ID是系统的8位日期(`date +%Y%m%d`)。节点ID是config.ini中自定义的node字段，用于本机。保存traceroute中出现的IP地址的文件名师config.ini中的trace_ip_file字段。  
+&ensp;&ensp;&ensp;&ensp;工作目录是配置文件config.ini中的cwd字段。测量ID是系统的8位日期(`date +%Y%m%d`)。节点ID是config.ini中自定义的node字段，用于标识本机。保存traceroute中出现的IP地址的文件名是config.ini中的trace_ip_file字段。  
 
 ### 结果文件的路径：
 * traceroute测量原始结果数据 路径是$工作目录/$测量ID.$节点ID.warts
