@@ -10,10 +10,10 @@
 &ensp;&ensp;&ensp;&ensp;工作目录是配置文件config.ini中的cwd字段。测量ID是系统的8位日期(`date +%Y%m%d`)。节点ID是config.ini中自定义的node字段，用于标识本机。保存traceroute中出现的IP地址的文件名是config.ini中的trace_ip_file字段。  
 
 ### 结果文件的路径：
-* traceroute测量原始结果数据 路径是$工作目录/$测量ID.$节点ID.warts
-* traceroute路径中中出现的IP地址集合 路径是$工作路径/$trace_ip_file
-* iffinder测量结果 路径是$工作路径/$测量ID.$节点ID.iffinder
-* midar测量结果 路径是$工作路径/run-$测量ID/midar-analysis/midar-noconflicts.sets  
+* traceroute测量原始结果数据 ————路径是$工作目录/$测量ID.$节点ID.warts
+* traceroute路径中出现的IP地址集合 ————路径是$工作路径/$trace_ip_file
+* iffinder测量结果 ————路径是$工作路径/$测量ID.$节点ID.iffinder
+* midar测量结果 ————路径是$工作路径/run-$测量ID/midar-analysis/midar-noconflicts.sets  
 
 ## 三、关于测量工具的说明
 ### 关于midar测量工具
