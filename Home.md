@@ -17,7 +17,7 @@
 
 ## 三、关于测量工具的说明
 ### 关于midar测量工具
-  &ensp;&ensp;&ensp;&ensp;midar工具是CAIDA组织的Ken Keys和Young Hyun开发并维护的，支持三种模式：midar-cor，midar-full(local)，midar-full(distributed)
+  &ensp;&ensp;&ensp;&ensp;midar工具是CAIDA组织的Ken Keys和Young Hyun开发并维护的，支持三种模式：midar-cor，midar-full(local)，midar-full(distributed)  
   &ensp;&ensp;&ensp;&ensp;本程序使用了第二种midar-full(local)模式，适用的问题规模在40000左右。  
   &ensp;&ensp;&ensp;&ensp;midar的运行流程步骤较多，每个步骤由大步骤和子步骤两部分组成。大步骤有"est", "disc", "elim", or "cor"，代表estimation,discover,eliminate，corroboration。小步骤有"-probe"，"-an"，代表probe,analyze。中间结果都被保存在了工作目录中run-$测量ID/路径下的以步骤名称命名的文件夹中。  
 
