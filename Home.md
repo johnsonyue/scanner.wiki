@@ -7,7 +7,7 @@
 
 ## 二、测量结果数据的目录结构
 ### 参数说明：  
-&ensp;&ensp;工作目录是配置文件config.ini中的cwd字段。测量ID是系统的8位日期(`date +%Y%m%d`)。节点ID是config.ini中自定义的node字段，用于本机。保存traceroute中出现的IP地址的文件名师config.ini中的trace_ip_file字段。  
+&ensp;&ensp;&ensp;&ensp;工作目录是配置文件config.ini中的cwd字段。测量ID是系统的8位日期(`date +%Y%m%d`)。节点ID是config.ini中自定义的node字段，用于本机。保存traceroute中出现的IP地址的文件名师config.ini中的trace_ip_file字段。  
 
 ### 结果文件的路径：
 * traceroute测量原始结果数据 路径是$工作目录/$测量ID.$节点ID.warts
@@ -17,8 +17,8 @@
 
 ## 三、关于测量工具的说明
 ### 关于midar测量工具
-  &ensp;&ensp;midar工具是CAIDA组织的Ken Keys和Young Hyun开发并维护的，支持三种模式：midar-cor，midar-full(local)，midar-full(distributed)
-  &ensp;&ensp;本程序使用了第二种midar-full(local)模式，适用的问题规模在40000左右。  
-  &ensp;&ensp;midar的运行流程步骤较多，每个步骤由大步骤和子步骤两部分组成。大步骤有"est", "disc", "elim", or "cor"，代表estimation,discover,eliminate，corroboration。小步骤有"-probe"，"-an"，代表probe,analyze。中间结果都被保存在了工作目录中run-$测量ID/路径下的以步骤名称命名的文件夹中。  
+  &ensp;&ensp;&ensp;&ensp;midar工具是CAIDA组织的Ken Keys和Young Hyun开发并维护的，支持三种模式：midar-cor，midar-full(local)，midar-full(distributed)
+  &ensp;&ensp;&ensp;&ensp;本程序使用了第二种midar-full(local)模式，适用的问题规模在40000左右。  
+  &ensp;&ensp;&ensp;&ensp;midar的运行流程步骤较多，每个步骤由大步骤和子步骤两部分组成。大步骤有"est", "disc", "elim", or "cor"，代表estimation,discover,eliminate，corroboration。小步骤有"-probe"，"-an"，代表probe,analyze。中间结果都被保存在了工作目录中run-$测量ID/路径下的以步骤名称命名的文件夹中。  
 
 (详见http://www.caida.org/tools/measurement/midar/README.midar)
